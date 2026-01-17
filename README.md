@@ -20,8 +20,8 @@ Passman is built for developers/power-users who want complete control over their
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/passman.git
-cd passman
+git clone https://github.com/ArpitShukla3/PasswordManager
+cd PasswordManager
 
 # Install dependencies
 npm install
